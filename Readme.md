@@ -2,7 +2,7 @@
 <img src="https://circafrax.github.io/assets/banniere.png" width="500">
 </p>
 
-# CodexCompression v3.5.4 - Simple et Universel
+# CodexCompression v3.6.0 - Simple et Universel
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/CircaFrax/CodexCompression/main/assets/CodexCompression_box.png" width="420">
