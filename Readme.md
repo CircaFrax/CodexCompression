@@ -109,4 +109,4 @@ Voir LICENCE.md
 
 ---
 **Fait partie de la suite Codex** — des logiciels qui s'utilisent sans installation, comme en 1998, mais en mieux.
-**v3.6.0 FINAL** - 70 formats
+---
