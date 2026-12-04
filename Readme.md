@@ -19,7 +19,7 @@
 <p align="center">
 
 ### ⬇ [Télécharger CodexCompression v3.6.0 (Windows)](https://github.com/CircaFrax/CodexCompression/releases/download/3.6.0/CodexCompression_v3.6.0.zip)
-`SHA256 : A COLLER APRES TON ZIP v3.6.0`
+`SHA256 : 8afe44d53758b9b96af8c27d84ae1044a52ec8dad8e5cb27ed8f3380e9ce33d5`
 
 </p>
 
